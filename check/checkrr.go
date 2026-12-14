@@ -547,6 +547,7 @@ func (c *Checkrr) checkFile(path string) {
 			args := []string{
 				"-v", "error",
 				"-hwaccel", "auto",
+				"-hwaccel_output_format", "vaapi",
 				"-i", path,
 				"-t", fmt.Sprintf("%d", c.ffMpegQuickSeconds),
 				"-f", "null", "-",
@@ -577,6 +578,7 @@ func (c *Checkrr) checkFile(path string) {
 			args := []string{
 				"-v", "error",
 				"-hwaccel", "auto",
+				"-hwaccel_output_format", "vaapi",
 				"-i", path,
 				"-f", "null", "-",
 			}
