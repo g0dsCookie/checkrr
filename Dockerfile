@@ -1,5 +1,5 @@
 FROM alpine:latest
-LABEL maintainer="aetaric@gmail.com"
+LABEL maintainer="g0dscookie@copr.icu"
 COPY checkrr /checkrr
 RUN apk add ffmpeg
 RUN apk add tzdata
